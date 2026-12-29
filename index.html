@@ -31,8 +31,7 @@ var PORTAL_LINK = 'https://script.google.com/macros/s/AKfycbxq7eT8KiZti6F6M1Hu5x
   var a = document.getElementById('go');
   if (PORTAL_LINK) {
     a.href = PORTAL_LINK;
-    setTimeout(function () { window.location.replace(PORTAL_LINK); }, 1200);
-  }
+if (window.matchMedia('(display-mode: standalone)').matches) { window.location.replace(PORTAL_LINK); }  }
 })();
 </script>
 </body>
